@@ -97,10 +97,7 @@ const filteredBrands = computed(() => {
   return [...featured, ...others]
 })
 
-const visibleBrands = computed(() => {
-  if (!props.compact || showAllCompact.value) return filteredBrands.value
-  return filteredBrands.value.slice(0, 8)
-})
+const visibleBrands = computed(() => filteredBrands.value)
 
 function resetFilters() {
   keyword.value = ''
@@ -249,13 +246,6 @@ function resetFilters() {
         :rank="idx + 1"
         :plans="PLANS"
       />
-
-      <div v-if="compact && !showAllCompact && filteredBrands.length > 8" class="tz-board-more">
-        <button type="button" class="tz-btn tz-btn-secondary" @click="showAllCompact = true">
-          展开查看全部 {{ filteredBrands.length }} 家收录品牌
-          <ChevronDown :size="16" />
-        </button>
-      </div>
     </div>
 
     <!-- Empty Filter Result -->
