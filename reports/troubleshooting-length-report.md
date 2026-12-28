@@ -1,0 +1,32 @@
+# 故障排查中心正文长度报告
+
+- `/troubleshooting/subscription/import-failed/`: **8646** 字（目标 3000，达标）
+- `/troubleshooting/subscription/update-failed/`: **7165** 字（目标 3000，达标）
+- `/troubleshooting/subscription/expired/`: **6882** 字（目标 3000，达标）
+- `/troubleshooting/subscription/no-nodes/`: **7573** 字（目标 3000，达标）
+- `/troubleshooting/subscription/config-format/`: **7615** 字（目标 3000，达标）
+- `/troubleshooting/windows/connection-failed/`: **6560** 字（目标 3000，达标）
+- `/troubleshooting/windows/system-proxy/`: **5814** 字（目标 3000，达标）
+- `/troubleshooting/windows/startup-failed/`: **5983** 字（目标 3000，达标）
+- `/troubleshooting/windows/update-failed/`: **5196** 字（目标 3000，达标）
+- `/troubleshooting/windows/network-diagnostics/`: **4919** 字（目标 3000，达标）
+- `/troubleshooting/macos/connection-failed/`: **5984** 字（目标 3000，达标）
+- `/troubleshooting/macos/system-proxy/`: **4829** 字（目标 3000，达标）
+- `/troubleshooting/macos/permission-issues/`: **4965** 字（目标 3000，达标）
+- `/troubleshooting/macos/crash-issues/`: **4837** 字（目标 3000，达标）
+- `/troubleshooting/ios/connection-failed/`: **6340** 字（目标 3000，达标）
+- `/troubleshooting/ios/shadowrocket-failed/`: **6129** 字（目标 3000，达标）
+- `/troubleshooting/ios/vpn-permission/`: **5444** 字（目标 3000，达标）
+- `/troubleshooting/ios/disconnection/`: **5984** 字（目标 3000，达标）
+- `/troubleshooting/android/connection-failed/`: **5867** 字（目标 3000，达标）
+- `/troubleshooting/android/v2rayng-failed/`: **5730** 字（目标 3000，达标）
+- `/troubleshooting/android/nekobox-issues/`: **6314** 字（目标 3000，达标）
+- `/troubleshooting/android/background-issues/`: **5753** 字（目标 3000，达标）
+- `/troubleshooting/linux/startup-failed/`: **4498** 字（目标 3000，达标）
+- `/troubleshooting/linux/permission-dependency/`: **4610** 字（目标 3000，达标）
+- `/troubleshooting/network/high-latency/`: **6217** 字（目标 3000，达标）
+- `/troubleshooting/network/packet-loss/`: **6711** 字（目标 3000，达标）
+- `/troubleshooting/network/peak-hour-slow/`: **5781** 字（目标 3000，达标）
+- `/troubleshooting/network/tcp-udp-issues/`: **5470** 字（目标 3000，达标）
+- `/troubleshooting/network/dns-issues/`: **5415** 字（目标 3000，达标）
+- `/troubleshooting/network/app-connection-issues/`: **5692** 字（目标 3000，达标）

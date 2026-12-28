@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="edgenova logo">
+  <defs>
+    <linearGradient id="g-edgenova" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#232323"/>
+      <stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="15" fill="url(#g-edgenova)"/>
+  <path d="M14 15h20M14 24h13M14 33h20" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/><circle cx="33.5" cy="24" r="3.2" fill="#FFFFFF"/>
+</svg>

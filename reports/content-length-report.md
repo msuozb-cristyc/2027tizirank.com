@@ -1,0 +1,133 @@
+# 2027梯子推荐榜｜全站正文有效字数审计报告
+
+- **达标页面数**：26 / 123
+- **未达标页面数**：97
+- **总有效正文字符数**：357,753
+- **平均有效正文字符数**：2,909
+
+## 已达标页面
+- `/guides/advanced/multi-device-guide/` — **5249** / 5000 字（教程/故障/技术百科）
+- `/guides/advanced/network-performance/` — **5144** / 5000 字（教程/故障/技术百科）
+- `/guides/advanced/subscription-management/` — **5809** / 5000 字（教程/故障/技术百科）
+- `/guides/android/nekobox-guide/` — **5902** / 5000 字（教程/故障/技术百科）
+- `/guides/android/v2rayng-guide/` — **5316** / 5000 字（教程/故障/技术百科）
+- `/guides/basics/what-is-airport/` — **5591** / 5000 字（教程/故障/技术百科）
+- `/guides/ios/shadowrocket-guide/` — **5480** / 5000 字（教程/故障/技术百科）
+- `/guides/windows/clash-verge-guide/` — **5452** / 5000 字（教程/故障/技术百科）
+- `/guides/windows/mihomo-party-guide/` — **5288** / 5000 字（教程/故障/技术百科）
+- `/guides/windows/system-proxy-guide/` — **5013** / 5000 字（教程/故障/技术百科）
+- `/guides/windows/v2rayn-guide/` — **5252** / 5000 字（教程/故障/技术百科）
+- `/guides/windows/windows-11-client/` — **6248** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/android/nekobox-issues/` — **5148** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/ios/connection-failed/` — **5106** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/ios/shadowrocket-failed/` — **5112** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/macos/connection-failed/` — **5107** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/network/dns-issues/` — **5059** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/network/high-latency/` — **5251** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/network/packet-loss/` — **5887** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/network/peak-hour-slow/` — **5084** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/subscription/config-format/` — **6351** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/subscription/expired/` — **5975** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/subscription/import-failed/` — **7259** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/subscription/no-nodes/` — **6237** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/subscription/update-failed/` — **6227** / 5000 字（教程/故障/技术百科）
+- `/troubleshooting/windows/connection-failed/` — **5651** / 5000 字（教程/故障/技术百科）
+
+## 待扩写页面（按差距降序）
+- `/brands/yunjing/` — 当前 **301** 字 / 目标 6000 字（差距 **5699** 字，品牌深度档案）
+- `/brands/huanqiuti/` — 当前 **311** 字 / 目标 6000 字（差距 **5689** 字，品牌深度档案）
+- `/brands/yuntu/` — 当前 **311** 字 / 目标 6000 字（差距 **5689** 字，品牌深度档案）
+- `/brands/kunpeng/` — 当前 **314** 字 / 目标 6000 字（差距 **5686** 字，品牌深度档案）
+- `/brands/liulianyun/` — 当前 **321** 字 / 目标 6000 字（差距 **5679** 字，品牌深度档案）
+- `/brands/shunyun/` — 当前 **321** 字 / 目标 6000 字（差距 **5679** 字，品牌深度档案）
+- `/brands/shenxing/` — 当前 **323** 字 / 目标 6000 字（差距 **5677** 字，品牌深度档案）
+- `/brands/yunjiexian/` — 当前 **324** 字 / 目标 6000 字（差距 **5676** 字，品牌深度档案）
+- `/brands/shandianshu/` — 当前 **325** 字 / 目标 6000 字（差距 **5675** 字，品牌深度档案）
+- `/brands/kuaili/` — 当前 **329** 字 / 目标 6000 字（差距 **5671** 字，品牌深度档案）
+- `/brands/dalaoyun/` — 当前 **332** 字 / 目标 6000 字（差距 **5668** 字，品牌深度档案）
+- `/brands/guangnianti/` — 当前 **333** 字 / 目标 6000 字（差距 **5667** 字，品牌深度档案）
+- `/brands/sujie/` — 当前 **345** 字 / 目标 6000 字（差距 **5655** 字，品牌深度档案）
+- `/brands/jilianyun/` — 当前 **395** 字 / 目标 6000 字（差距 **5605** 字，品牌深度档案）
+- `/guides/linux/` — 当前 **40** 字 / 目标 5000 字（差距 **4960** 字，教程/故障/技术百科）
+- `/guides/windows/` — 当前 **41** 字 / 目标 5000 字（差距 **4959** 字，教程/故障/技术百科）
+- `/guides/ios/` — 当前 **42** 字 / 目标 5000 字（差距 **4958** 字，教程/故障/技术百科）
+- `/guides/advanced/` — 当前 **44** 字 / 目标 5000 字（差距 **4956** 字，教程/故障/技术百科）
+- `/troubleshooting/ios/` — 当前 **44** 字 / 目标 5000 字（差距 **4956** 字，教程/故障/技术百科）
+- `/troubleshooting/linux/` — 当前 **45** 字 / 目标 5000 字（差距 **4955** 字，教程/故障/技术百科）
+- `/troubleshooting/macos/` — 当前 **46** 字 / 目标 5000 字（差距 **4954** 字，教程/故障/技术百科）
+- `/guides/macos/` — 当前 **47** 字 / 目标 5000 字（差距 **4953** 字，教程/故障/技术百科）
+- `/troubleshooting/windows/` — 当前 **47** 字 / 目标 5000 字（差距 **4953** 字，教程/故障/技术百科）
+- `/guides/android/` — 当前 **48** 字 / 目标 5000 字（差距 **4952** 字，教程/故障/技术百科）
+- `/troubleshooting/subscription/` — 当前 **48** 字 / 目标 5000 字（差距 **4952** 字，教程/故障/技术百科）
+- `/troubleshooting/android/` — 当前 **49** 字 / 目标 5000 字（差距 **4951** 字，教程/故障/技术百科）
+- `/troubleshooting/network/` — 当前 **52** 字 / 目标 5000 字（差距 **4948** 字，教程/故障/技术百科）
+- `/guides/basics/` — 当前 **53** 字 / 目标 5000 字（差距 **4947** 字，教程/故障/技术百科）
+- `/rankings/value/` — 当前 **61** 字 / 目标 5000 字（差距 **4939** 字，分类排行榜）
+- `/rankings/yearly/` — 当前 **75** 字 / 目标 5000 字（差距 **4925** 字，分类排行榜）
+- `/ai/tools/` — 当前 **78** 字 / 目标 5000 字（差距 **4922** 字，AI 专题）
+- `/rankings/streaming/` — 当前 **82** 字 / 目标 5000 字（差距 **4918** 字，分类排行榜）
+- `/rankings/new/` — 当前 **83** 字 / 目标 5000 字（差距 **4917** 字，分类排行榜）
+- `/rankings/gaming/` — 当前 **84** 字 / 目标 5000 字（差距 **4916** 字，分类排行榜）
+- `/rankings/monthly/` — 当前 **84** 字 / 目标 5000 字（差距 **4916** 字，分类排行榜）
+- `/rankings/speed/` — 当前 **90** 字 / 目标 5000 字（差距 **4910** 字，分类排行榜）
+- `/coupons/` — 当前 **91** 字 / 目标 5000 字（差距 **4909** 字，套餐/优惠专题）
+- `/clients/` — 当前 **125** 字 / 目标 5000 字（差距 **4875** 字，客户端教程/中心）
+- `/rankings/student/` — 当前 **127** 字 / 目标 5000 字（差距 **4873** 字，分类排行榜）
+- `/rankings/stability/` — 当前 **128** 字 / 目标 5000 字（差距 **4872** 字，分类排行榜）
+- `/rankings/cheap/` — 当前 **138** 字 / 目标 5000 字（差距 **4862** 字，分类排行榜）
+- `/ai/` — 当前 **185** 字 / 目标 5000 字（差距 **4815** 字，AI 专题）
+- `/brands/` — 当前 **236** 字 / 目标 5000 字（差距 **4764** 字，品牌索引中心）
+- `/safety/` — 当前 **267** 字 / 目标 5000 字（差距 **4733** 字，教程/故障/技术百科）
+- `/guides/` — 当前 **317** 字 / 目标 5000 字（差距 **4683** 字，教程/故障/技术百科）
+- `/troubleshooting/` — 当前 **327** 字 / 目标 5000 字（差距 **4673** 字，教程/故障/技术百科）
+- `/safety/iepl-vs-iplc/` — 当前 **448** 字 / 目标 5000 字（差距 **4552** 字，教程/故障/技术百科）
+- `/guides/subscription-import/` — 当前 **454** 字 / 目标 5000 字（差距 **4546** 字，教程/故障/技术百科）
+- `/ai/gemini/` — 当前 **2004** 字 / 目标 5000 字（差距 **2996** 字，AI 专题）
+- `/ai/troubleshooting/` — 当前 **2042** 字 / 目标 5000 字（差距 **2958** 字，AI 专题）
+- `/compare/` — 当前 **3132** 字 / 目标 6000 字（差距 **2868** 字，品牌横向对比）
+- `/ai/chatgpt/` — 当前 **2214** 字 / 目标 5000 字（差距 **2786** 字，AI 专题）
+- `/ai/tutorials/` — 当前 **2220** 字 / 目标 5000 字（差距 **2780** 字，AI 专题）
+- `/ai/security/` — 当前 **2423** 字 / 目标 5000 字（差距 **2577** 字，AI 专题）
+- `/rankings/ai/` — 当前 **2484** 字 / 目标 5000 字（差距 **2516** 字，分类排行榜）
+- `/plans/` — 当前 **2580** 字 / 目标 5000 字（差距 **2420** 字，套餐/优惠专题）
+- `/rankings/dedicated/` — 当前 **2632** 字 / 目标 5000 字（差距 **2368** 字，分类排行榜）
+- `/ai/claude/` — 当前 **2709** 字 / 目标 5000 字（差距 **2291** 字，AI 专题）
+- `/rankings/2027/` — 当前 **5863** 字 / 目标 8000 字（差距 **2137** 字，核心总榜/年度榜）
+- `/clients/clash-verge-rev/` — 当前 **3454** 字 / 目标 5000 字（差距 **1546** 字，客户端教程/中心）
+- `/brands/edgenova/` — 当前 **4486** 字 / 目标 6000 字（差距 **1514** 字，品牌深度档案）
+- `/rankings/` — 当前 **6642** 字 / 目标 8000 字（差距 **1358** 字，核心总榜/年度榜）
+- `/methodology/` — 当前 **3663** 字 / 目标 5000 字（差距 **1337** 字，教程/故障/技术百科）
+- `/troubleshooting/linux/startup-failed/` — 当前 **4010** 字 / 目标 5000 字（差距 **990** 字，教程/故障/技术百科）
+- `/guides/linux/linux-client-guide/` — 当前 **4032** 字 / 目标 5000 字（差距 **968** 字，教程/故障/技术百科）
+- `/guides/macos/clash-verge-macos/` — 当前 **4192** 字 / 目标 5000 字（差距 **808** 字，教程/故障/技术百科）
+- `/troubleshooting/macos/system-proxy/` — 当前 **4206** 字 / 目标 5000 字（差距 **794** 字，教程/故障/技术百科）
+- `/troubleshooting/macos/permission-issues/` — 当前 **4265** 字 / 目标 5000 字（差距 **735** 字，教程/故障/技术百科）
+- `/troubleshooting/macos/crash-issues/` — 当前 **4277** 字 / 目标 5000 字（差距 **723** 字，教程/故障/技术百科）
+- `/troubleshooting/linux/permission-dependency/` — 当前 **4285** 字 / 目标 5000 字（差距 **715** 字，教程/故障/技术百科）
+- `/guides/macos/stash-guide/` — 当前 **4323** 字 / 目标 5000 字（差距 **677** 字，教程/故障/技术百科）
+- `/guides/basics/client-selection/` — 当前 **4330** 字 / 目标 5000 字（差距 **670** 字，教程/故障/技术百科）
+- `/guides/ios/iphone-client-guide/` — 当前 **4384** 字 / 目标 5000 字（差距 **616** 字，教程/故障/技术百科）
+- `/guides/linux/config-management/` — 当前 **4400** 字 / 目标 5000 字（差距 **600** 字，教程/故障/技术百科）
+- `/troubleshooting/network/tcp-udp-issues/` — 当前 **4418** 字 / 目标 5000 字（差距 **582** 字，教程/故障/技术百科）
+- `/troubleshooting/ios/vpn-permission/` — 当前 **4463** 字 / 目标 5000 字（差距 **537** 字，教程/故障/技术百科）
+- `/guides/macos/surge-guide/` — 当前 **4474** 字 / 目标 5000 字（差距 **526** 字，教程/故障/技术百科）
+- `/troubleshooting/android/v2rayng-failed/` — 当前 **4495** 字 / 目标 5000 字（差距 **505** 字，教程/故障/技术百科）
+- `/guides/ios/stash-guide/` — 当前 **4504** 字 / 目标 5000 字（差距 **496** 字，教程/故障/技术百科）
+- `/guides/basics/plan-selection/` — 当前 **4591** 字 / 目标 5000 字（差距 **409** 字，教程/故障/技术百科）
+- `/guides/basics/node-and-route/` — 当前 **4614** 字 / 目标 5000 字（差距 **386** 字，教程/故障/技术百科）
+- `/troubleshooting/windows/update-failed/` — 当前 **4636** 字 / 目标 5000 字（差距 **364** 字，教程/故障/技术百科）
+- `/guides/linux/sing-box-guide/` — 当前 **4679** 字 / 目标 5000 字（差距 **321** 字，教程/故障/技术百科）
+- `/guides/basics/subscription-guide/` — 当前 **4715** 字 / 目标 5000 字（差距 **285** 字，教程/故障/技术百科）
+- `/guides/android/android-client-guide/` — 当前 **4720** 字 / 目标 5000 字（差距 **280** 字，教程/故障/技术百科）
+- `/troubleshooting/windows/network-diagnostics/` — 当前 **4730** 字 / 目标 5000 字（差距 **270** 字，教程/故障/技术百科）
+- `/troubleshooting/android/connection-failed/` — 当前 **4756** 字 / 目标 5000 字（差距 **244** 字，教程/故障/技术百科）
+- `/guides/ios/quantumult-x-guide/` — 当前 **4770** 字 / 目标 5000 字（差距 **230** 字，教程/故障/技术百科）
+- `/troubleshooting/android/background-issues/` — 当前 **4807** 字 / 目标 5000 字（差距 **193** 字，教程/故障/技术百科）
+- `/guides/advanced/client-logs/` — 当前 **4821** 字 / 目标 5000 字（差距 **179** 字，教程/故障/技术百科）
+- `/troubleshooting/ios/disconnection/` — 当前 **4854** 字 / 目标 5000 字（差距 **146** 字，教程/故障/技术百科）
+- `/troubleshooting/network/app-connection-issues/` — 当前 **4889** 字 / 目标 5000 字（差距 **111** 字，教程/故障/技术百科）
+- `/troubleshooting/windows/system-proxy/` — 当前 **4894** 字 / 目标 5000 字（差距 **106** 字，教程/故障/技术百科）
+- `/guides/android/sing-box-guide/` — 当前 **4912** 字 / 目标 5000 字（差距 **88** 字，教程/故障/技术百科）
+- `/troubleshooting/windows/startup-failed/` — 当前 **4917** 字 / 目标 5000 字（差距 **83** 字，教程/故障/技术百科）
+- `/guides/macos/macos-client-guide/` — 当前 **4945** 字 / 目标 5000 字（差距 **55** 字，教程/故障/技术百科）
+- `/guides/advanced/tcp-udp-guide/` — 当前 **4988** 字 / 目标 5000 字（差距 **12** 字，教程/故障/技术百科）

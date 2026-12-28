@@ -1,0 +1,204 @@
+/* ==========================================================================
+   2027 TiziRank — Editorial Markdown Content Styling
+   ========================================================================== */
+
+.tz-prose {
+  color: var(--color-primary);
+  font-size: 1.03125rem;
+  line-height: 1.82;
+}
+
+.tz-prose > :first-child {
+  margin-top: 0;
+}
+
+.tz-prose h1 {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.22;
+  margin: 0 0 20px;
+  color: var(--color-dark);
+}
+
+.tz-prose h2 {
+  font-size: clamp(1.35rem, 2vw, 1.625rem);
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  line-height: 1.32;
+  margin: 44px 0 16px;
+  color: var(--color-dark);
+  scroll-margin-top: calc(var(--header-height) + 24px);
+}
+
+.tz-prose h3 {
+  font-size: 1.1875rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+  margin: 30px 0 12px;
+  color: var(--color-primary);
+  scroll-margin-top: calc(var(--header-height) + 24px);
+}
+
+.tz-prose h4 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 22px 0 8px;
+  color: var(--color-primary);
+}
+
+.tz-prose p {
+  margin: 0 0 18px;
+  color: #2B2B2B;
+}
+
+.tz-prose a:not(.tz-btn) {
+  color: var(--color-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(23, 23, 23, 0.26);
+  text-underline-offset: 4px;
+}
+
+.tz-prose a:not(.tz-btn):hover {
+  text-decoration-color: var(--color-dark);
+}
+
+.tz-prose ul,
+.tz-prose ol {
+  margin: 0 0 20px;
+  padding-left: 1.45em;
+}
+
+.tz-prose li {
+  margin-bottom: 8px;
+  color: #2B2B2B;
+}
+
+.tz-prose strong {
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.tz-prose blockquote {
+  margin: 24px 0;
+  padding: 18px 24px;
+  background: var(--color-surface-soft);
+  border-radius: 20px;
+  color: var(--color-secondary);
+}
+
+.tz-prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.tz-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--color-surface-soft);
+  padding: 2px 7px;
+  border-radius: 8px;
+  color: var(--color-dark);
+}
+
+.tz-prose pre {
+  margin: 24px 0;
+  padding: 20px 24px;
+  background: #171717;
+  color: #F4F4F2;
+  border-radius: 20px;
+  overflow-x: auto;
+  line-height: 1.65;
+}
+
+.tz-prose pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+  font-size: 0.875rem;
+}
+
+/* Soft, Borderless Editorial Tables */
+.tz-prose table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 28px 0;
+  background: var(--color-surface);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+  display: block;
+  overflow-x: auto;
+}
+
+.tz-prose thead {
+  background: var(--color-surface-soft);
+}
+
+.tz-prose th,
+.tz-prose td {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+
+.tz-prose th {
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.tz-prose tbody tr {
+  transition: background-color var(--duration-fast) ease;
+}
+
+.tz-prose tbody tr:nth-child(even) {
+  background: rgba(247, 247, 246, 0.55);
+}
+
+.tz-prose tbody tr:hover {
+  background: var(--color-surface-soft);
+}
+
+.tz-prose hr {
+  border: none;
+  height: 1px;
+  background: rgba(17, 17, 17, 0.06);
+  margin: 36px 0;
+}
+
+/* Custom Callout Containers */
+.tz-prose .custom-block {
+  margin: 24px 0;
+  padding: 18px 22px;
+  border-radius: 20px;
+  background: var(--color-surface-soft);
+}
+
+.tz-prose .custom-block-title {
+  font-weight: 700;
+  margin-bottom: 6px;
+  font-size: 0.9375rem;
+}
+
+.tz-prose .custom-block.tip {
+  background: var(--tag-green-bg);
+  color: var(--tag-green-ink);
+}
+
+.tz-prose .custom-block.warning {
+  background: var(--tag-yellow-bg);
+  color: var(--tag-yellow-ink);
+}
+
+.tz-prose .custom-block.danger {
+  background: var(--tag-red-bg);
+  color: var(--tag-red-ink);
+}
+
+.tz-prose .custom-block.info {
+  background: var(--tag-blue-bg);
+  color: var(--tag-blue-ink);
+}

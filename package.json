@@ -1,0 +1,32 @@
+{
+  "name": "2027tizirank",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2027梯子推荐榜 (2027 TiziRank) — 独立榜单型博客、品牌评测平台与网络知识中心",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "search": "pagefind --site docs/.vitepress/dist",
+    "validate:data": "tsx scripts/validate-data.ts",
+    "audit:seo": "tsx scripts/audit-seo.ts",
+    "audit:links": "tsx scripts/audit-links.ts",
+    "audit:content": "tsx scripts/content-audit.ts",
+    "audit:phase09": "tsx scripts/phase09-audit.ts",
+    "audit:phase10": "tsx scripts/phase10-audit.ts",
+    "indexnow:submit": "tsx scripts/indexnow-submit.ts",
+    "check": "npm run validate:data && npm run audit:seo && npm run audit:links",
+    "build:all": "npm run check && npm run build && npm run search"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "lucide-vue-next": "^0.469.0",
+    "pagefind": "^1.3.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitepress": "^1.6.3"
+  }
+}

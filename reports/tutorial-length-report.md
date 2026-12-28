@@ -1,0 +1,32 @@
+# 教程中心正文长度报告
+
+- `/guides/basics/what-is-airport/`: **6482** 字（目标 3000，达标）
+- `/guides/basics/subscription-guide/`: **5671** 字（目标 3000，达标）
+- `/guides/basics/plan-selection/`: **5291** 字（目标 3000，达标）
+- `/guides/basics/node-and-route/`: **5468** 字（目标 3000，达标）
+- `/guides/basics/client-selection/`: **5968** 字（目标 3000，达标）
+- `/guides/windows/windows-11-client/`: **7112** 字（目标 3000，达标）
+- `/guides/windows/clash-verge-guide/`: **6255** 字（目标 3000，达标）
+- `/guides/windows/mihomo-party-guide/`: **6252** 字（目标 3000，达标）
+- `/guides/windows/v2rayn-guide/`: **6079** 字（目标 3000，达标）
+- `/guides/windows/system-proxy-guide/`: **5662** 字（目标 3000，达标）
+- `/guides/macos/macos-client-guide/`: **5929** 字（目标 3000，达标）
+- `/guides/macos/clash-verge-macos/`: **5289** 字（目标 3000，达标）
+- `/guides/macos/surge-guide/`: **5788** 字（目标 3000，达标）
+- `/guides/macos/stash-guide/`: **5365** 字（目标 3000，达标）
+- `/guides/ios/iphone-client-guide/`: **5660** 字（目标 3000，达标）
+- `/guides/ios/shadowrocket-guide/`: **6736** 字（目标 3000，达标）
+- `/guides/ios/quantumult-x-guide/`: **5729** 字（目标 3000，达标）
+- `/guides/ios/stash-guide/`: **5595** 字（目标 3000，达标）
+- `/guides/android/android-client-guide/`: **5845** 字（目标 3000，达标）
+- `/guides/android/v2rayng-guide/`: **6393** 字（目标 3000，达标）
+- `/guides/android/nekobox-guide/`: **7862** 字（目标 3000，达标）
+- `/guides/android/sing-box-guide/`: **6306** 字（目标 3000，达标）
+- `/guides/linux/linux-client-guide/`: **4675** 字（目标 3000，达标）
+- `/guides/linux/sing-box-guide/`: **4508** 字（目标 3000，达标）
+- `/guides/linux/config-management/`: **4283** 字（目标 3000，达标）
+- `/guides/advanced/subscription-management/`: **6563** 字（目标 3000，达标）
+- `/guides/advanced/tcp-udp-guide/`: **6423** 字（目标 3000，达标）
+- `/guides/advanced/network-performance/`: **5921** 字（目标 3000，达标）
+- `/guides/advanced/client-logs/`: **5924** 字（目标 3000，达标）
+- `/guides/advanced/multi-device-guide/`: **6127** 字（目标 3000，达标）

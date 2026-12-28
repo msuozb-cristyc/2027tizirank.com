@@ -1,0 +1,86 @@
+/* ==========================================================================
+   2027 TiziRank — Monochrome Titanium & Champagne-Pearl Jelly Glass Tokens
+   高级黑白极简基底 + 钛银/香槟微光果冻玻璃 · 原创 Site DNA
+   ========================================================================== */
+
+:root {
+  /* Core Monochrome Surfaces (Warm Stone & Alabaster — never flat sterile white) */
+  --color-bg: #F2F2EF;
+  --color-bg-elevated: #F8F8F6;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #EAEAE5;
+  --color-surface-muted: #E0DFD9;
+
+  /* Ink & Typography Hierarchy */
+  --color-primary: #141413;
+  --color-secondary: #52524E;
+  --color-muted: #82827C;
+  --color-subtle: #A8A7A0;
+
+  /* Deep Carbon Obsidian Accents */
+  --color-dark: #111110;
+  --color-dark-soft: #232321;
+  --color-dark-hover: #30302D;
+
+  /* Restrained Luxury Micro-Accents (Champagne Gold + Sage, strictly subordinate to B&W) */
+  --accent-indigo: #171716;
+  --accent-champagne: #A88346;
+  --accent-champagne-soft: #F6EFE2;
+  --accent-emerald: #1F6F54;
+
+  --accent-grad-text: linear-gradient(120deg, #0D0D0C 0%, #2E2E2B 68%, #59554C 100%);
+
+  /* Frosted Monochrome Jelly Glass Layers */
+  --glass-white: rgba(255, 255, 255, 0.8);
+  --glass-strong: rgba(255, 255, 255, 0.9);
+  --glass-highlight: rgba(255, 255, 255, 0.96);
+  --glass-edge: rgba(17, 17, 16, 0.075);
+  --glass-edge-hover: rgba(17, 17, 16, 0.18);
+  --glass-hairline: rgba(17, 17, 16, 0.06);
+
+  /* Soft Sculptural Studio Shadows */
+  --shadow-xs: 0 4px 16px rgba(0, 0, 0, 0.038);
+  --shadow-soft: 0 12px 38px rgba(0, 0, 0, 0.055), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-floating: 0 20px 54px rgba(0, 0, 0, 0.095), 0 4px 14px rgba(0, 0, 0, 0.04);
+  --shadow-jelly: 0 16px 46px rgba(0, 0, 0, 0.068), inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  --shadow-dark: 0 20px 48px rgba(0, 0, 0, 0.24);
+
+  /* Functional Micro-Accent Pills (Muted, organic, never breaks B&W harmony) */
+  --tag-green-bg: #ECF7F1;
+  --tag-green-ink: #1D6A4E;
+  --tag-yellow-bg: #F8F1E1;
+  --tag-yellow-ink: #8C6625;
+  --tag-purple-bg: #F2F0F5;
+  --tag-purple-ink: #4A3F5C;
+  --tag-blue-bg: #EEF2F5;
+  --tag-blue-ink: #2C4A63;
+  --tag-red-bg: #FAF0F0;
+  --tag-red-ink: #9E3333;
+  --tag-neutral-bg: #EBEBE6;
+  --tag-neutral-ink: #3B3B37;
+
+  /* Unified Rounded Geometry */
+  --radius-hero: 32px;
+  --radius-card: 26px;
+  --radius-panel: 22px;
+  --radius-sm: 16px;
+  --radius-input: 18px;
+  --radius-modal: 26px;
+  --radius-button: 999px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-sans: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1360px;
+  --header-height: 72px;
+  --section-gap: 48px;
+
+  /* Motion */
+  --ease-jelly: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 420ms;
+}

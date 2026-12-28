@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="kunpeng logo">
+  <defs>
+    <linearGradient id="g-kunpeng" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2A2A2A"/>
+      <stop offset="100%" stop-color="#151515"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="15" fill="url(#g-kunpeng)"/>
+  <path d="M13 31c4.5-9 10.5-14 22-16-4 7-9 13-16 17l-6-1z" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round"/>
+</svg>

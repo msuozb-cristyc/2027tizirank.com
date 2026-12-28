@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="yunjiexian logo">
+  <defs>
+    <linearGradient id="g-yunjiexian" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#262626"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="15" fill="url(#g-yunjiexian)"/>
+  <path d="M12 24h24" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><path d="M16 18c4-4 12-4 16 0M16 30c4 4 12 4 16 0" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

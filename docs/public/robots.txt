@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /internal/
+Disallow: /drafts/
+
+Sitemap: https://2027tizirank.com/sitemap.xml

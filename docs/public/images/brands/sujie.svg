@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="sujie logo">
+  <defs>
+    <linearGradient id="g-sujie" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F3F1"/>
+      <stop offset="100%" stop-color="#E4E4E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="15" fill="url(#g-sujie)"/>
+  <path d="M14 20h18l-5.5-5.5M34 28H16l5.5 5.5" stroke="#171717" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

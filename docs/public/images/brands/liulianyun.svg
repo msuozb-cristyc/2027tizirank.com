@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="liulianyun logo">
+  <defs>
+    <linearGradient id="g-liulianyun" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F3F1"/>
+      <stop offset="100%" stop-color="#E4E4E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="15" fill="url(#g-liulianyun)"/>
+  <polygon points="24,12 34,18 34,30 24,36 14,30 14,18" stroke="#171717" stroke-width="2.5" stroke-linejoin="round"/><circle cx="24" cy="24" r="3.5" fill="#171717"/>
+</svg>
