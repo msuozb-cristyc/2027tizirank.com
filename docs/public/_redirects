@@ -1,4 +1,0 @@
-# Cloudflare Pages canonical host redirect: force non-www HTTPS
-https://www.2027tizirank.com/* https://2027tizirank.com/:splat 301!
-http://www.2027tizirank.com/* https://2027tizirank.com/:splat 301!
-http://2027tizirank.com/* https://2027tizirank.com/:splat 301!
