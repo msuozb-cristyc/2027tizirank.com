@@ -14,6 +14,7 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
   appearance: false,
+  srcExclude: ['GITHUB-DUAL-ACCOUNT-AUTH.md'],
   sitemap: {
     hostname: SITE_URL
   },
