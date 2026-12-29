@@ -1,6 +1,6 @@
 # 全局 Robots 与索引隔离审计报告（global-robots-audit）
 
-- **审计时间 (UTC)**：2026-12-29T07:42:24.486Z
+- **审计时间 (UTC)**：2026-12-29T07:45:10.960Z
 - **结论**：**PASS（生产环境无任何全局 noindex/nofollow 阻断）**
 
 | 检查项 | 实测结果 | 状态 |
@@ -12,4 +12,4 @@
 | `docs/public/_redirects` | 已在 Day 02 移除无效域名级规则，无错误重定向 | PASS |
 | Apache `.htaccess` | 项目未部署于 Apache，当前为 Cloudflare Pages 静态托管 | N/A |
 | 生产域 `https://2027tizirank.com/` | `X-Robots-Tag: --`（允许索引） | PASS |
-| 预览域 `https://2027tizirank-com.pages.dev/` | `X-Robots-Tag: --` | 已记录 |
+| 预览域 `https://2027tizirank-com.pages.dev/` | `X-Robots-Tag: noindex, nofollow` | 已记录 |

@@ -1,6 +1,6 @@
 # 全站索引扫描总报告（sitewide-index-audit）
 
-- **扫描时间 (UTC)**：2026-12-29T07:42:24.486Z
+- **扫描时间 (UTC)**：2026-12-29T07:45:10.960Z
 - **扫描范围**：线上 `https://2027tizirank.com/sitemap.xml` 全部 **198 个 URL**（含原 128 页 + V2.0 新增 70 页），使用 **Bingbot/2.0 UA** 逐页实测。
 - **完整明细表**：[sitewide-index-audit.csv](./sitewide-index-audit.csv)
 
@@ -18,13 +18,13 @@
 
 ## 二、全局域名入口实测（Bingbot UA）
 
-| 入口 URL | 首跳状态 | 最终地址 | X-Robots-Tag | 是否合规 |
-|---|---:|---|---|---|
-| `https://2027tizirank.com/` | 200 | `https://2027tizirank.com/` | `--` | PASS（生产规范域） |
-| `https://www.2027tizirank.com/` | 200 | `https://www.2027tizirank.com/` | `--` | **需在 Cloudflare 后台配置 301 → 根域** |
-| `http://2027tizirank.com/` | 200 | `https://2027tizirank.com/` | `--` | PASS |
-| `http://www.2027tizirank.com/` | 200 | `https://www.2027tizirank.com/` | `--` | 跳至 https://www，配好 www 301 后自动归一 |
-| `https://2027tizirank-com.pages.dev/` | 200 | `https://2027tizirank-com.pages.dev/` | `--` | 预览域隔离核查 |
+| 入口 URL | 重定向链与最终状态 | 最终地址 | X-Robots-Tag | 是否合规 |
+|---|---|---|---|---|
+| `https://2027tizirank.com/` | `200` | `https://2027tizirank.com/` | `--` | PASS（生产规范域） |
+| `https://www.2027tizirank.com/` | `200` | `https://www.2027tizirank.com/` | `--` | **需在 Cloudflare 后台配置 301 → 根域** |
+| `http://2027tizirank.com/` | `301 -> https://2027tizirank.com/ 200` | `https://2027tizirank.com/` | `--` | PASS |
+| `http://www.2027tizirank.com/` | `301 -> https://www.2027tizirank.com/ 200` | `https://www.2027tizirank.com/` | `--` | 跳至 https://www，配好 www 301 后自动归一 |
+| `https://2027tizirank-com.pages.dev/` | `200` | `https://2027tizirank-com.pages.dev/` | `noindex, nofollow` | PASS（已隔离预览域） |
 
 ## 三、孤立页面与内容厚度统计
 
