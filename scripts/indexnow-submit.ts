@@ -66,27 +66,34 @@ async function main() {
     urlList: urls
   }
 
-  try {
-    const res = await fetch('https://api.indexnow.org/indexnow', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json; charset=utf-8' },
-      body: JSON.stringify(payload)
-    })
-    const statusText = `${res.status} ${res.statusText}`
-    if (res.ok) {
-      console.log(`✅ IndexNow submitted ${urls.length} URLs (${statusText})`)
-      appendLog(`| ${now} | PASS (${res.status}) | ${urls.length} | 成功提交至 api.indexnow.org |`)
-    } else {
-      const body = await res.text()
-      console.error(`❌ IndexNow failed (${statusText}): ${body}`)
-      appendLog(`| ${now} | FAIL (${res.status}) | ${urls.length} | ${body.slice(0, 120).replace(/\|/g, '/')} |`)
+  const endpoints = [
+    { name: 'www.bing.com/indexnow', url: 'https://www.bing.com/indexnow' },
+    { name: 'api.indexnow.org/indexnow', url: 'https://api.indexnow.org/indexnow' }
+  ]
+
+  for (const ep of endpoints) {
+    try {
+      const res = await fetch(ep.url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify(payload)
+      })
+      const statusText = `${res.status} ${res.statusText}`
+      if (res.ok) {
+        console.log(`✅ [${ep.name}] submitted ${urls.length} URLs (${statusText})`)
+        appendLog(`| ${now} | PASS (${res.status}) | ${urls.length} | 成功提交至 ${ep.name} |`)
+      } else {
+        const body = await res.text()
+        console.error(`❌ [${ep.name}] failed (${statusText}): ${body}`)
+        appendLog(`| ${now} | FAIL (${res.status}) | ${urls.length} | ${ep.name}: ${body.slice(0, 120).replace(/\|/g, '/')} |`)
+        process.exitCode = 1
+      }
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err)
+      console.error(`❌ [${ep.name}] network error: ${msg}`)
+      appendLog(`| ${now} | ERROR | ${urls.length} | ${ep.name}: ${msg.slice(0, 120).replace(/\|/g, '/')} |`)
       process.exitCode = 1
     }
-  } catch (err) {
-    const msg = err instanceof Error ? err.message : String(err)
-    console.error(`❌ IndexNow network error: ${msg}`)
-    appendLog(`| ${now} | ERROR | ${urls.length} | ${msg.slice(0, 120).replace(/\|/g, '/')} |`)
-    process.exitCode = 1
   }
 }
 
