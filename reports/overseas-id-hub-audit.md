@@ -1,7 +1,7 @@
 # 海外 ID 专题中心审计报告（overseas-id-hub-audit）
 
-- **入口 URL**：`/overseas-id/`（1 个主枢纽 + 8 个分类页 + 12 篇首批文章）
-- **长期规划目标**：150 篇（首批已发布 12 篇，全部达标 12/12）
+- **入口 URL**：`/overseas-id/`（1 个主枢纽 + 8 个分类页 + 24 篇首批文章）
+- **长期规划目标**：150 篇（首批已发布 24 篇，全部达标 24/24）
 - **合规核查**：严禁共享账号/盗用凭证/黑卡推广，全部引用 Apple / Google 官方政策文档。
 
 | ID | URL | 分类 | 有效字符 | 内链 | 状态 |
@@ -18,3 +18,15 @@
 | oid-010 | /overseas-id/payment/apple-id-payment-none-option/ | payment | 2636 | 5 | PASS |
 | oid-011 | /overseas-id/troubleshooting/cannot-create-apple-id-at-this-time/ | troubleshooting | 2595 | 5 | PASS |
 | oid-012 | /overseas-id/google-account/google-account-region-and-security-guide/ | google-account | 2459 | 5 | PASS |
+| oid-013 | /overseas-id/apple-id/manage-multiple-region-apple-ids/ | apple-id | 3173 | 8 | PASS |
+| oid-014 | /overseas-id/us-apple-id/us-tax-free-states-billing-guide/ | us-apple-id | 3174 | 6 | PASS |
+| oid-015 | /overseas-id/us-apple-id/download-chatgpt-claude-ios-us-store/ | us-apple-id | 3355 | 13 | PASS |
+| oid-016 | /overseas-id/jp-apple-id/jp-apple-id-payment-and-gift-card/ | jp-apple-id | 3239 | 7 | PASS |
+| oid-017 | /overseas-id/hk-apple-id/hk-apple-id-vs-tw-apple-id/ | hk-apple-id | 3122 | 13 | PASS |
+| oid-018 | /overseas-id/account-security/apple-id-trusted-phone-number-guide/ | account-security | 2960 | 6 | PASS |
+| oid-019 | /overseas-id/account-security/apple-id-phishing-and-activation-lock-prevention/ | account-security | 2986 | 5 | PASS |
+| oid-020 | /overseas-id/payment/clear-apple-id-balance-before-region-switch/ | payment | 3198 | 5 | PASS |
+| oid-021 | /overseas-id/payment/apple-id-subscription-cancel-and-refund/ | payment | 3455 | 5 | PASS |
+| oid-022 | /overseas-id/troubleshooting/apple-id-disabled-in-app-store-fix/ | troubleshooting | 3275 | 5 | PASS |
+| oid-023 | /overseas-id/troubleshooting/apple-id-verification-code-not-received/ | troubleshooting | 2991 | 5 | PASS |
+| oid-024 | /overseas-id/google-account/google-play-region-switch-and-payment-profile/ | google-account | 3392 | 5 | PASS |
