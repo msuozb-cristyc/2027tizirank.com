@@ -22,7 +22,8 @@ const navItems = [
   { label: '客户端', href: '/clients/' },
   { label: '教程中心', href: '/guides/' },
   { label: '故障排查', href: '/troubleshooting/' },
-  { label: 'News', href: '/news/' }
+  { label: '问题库', href: '/questions/' },
+  { label: '海外 ID', href: '/overseas-id/' }
 ]
 
 function isActive(href: string): boolean {

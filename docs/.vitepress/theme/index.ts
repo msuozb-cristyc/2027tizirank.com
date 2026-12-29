@@ -14,6 +14,8 @@ import AIToolsDirectory from './components/AIToolsDirectory.vue'
 import ClientDirectoryView from './components/ClientDirectoryView.vue'
 import GuidesDirectoryView from './components/GuidesDirectoryView.vue'
 import TroubleshootingDirectoryView from './components/TroubleshootingDirectoryView.vue'
+import QuestionHubView from './components/QuestionHubView.vue'
+import OverseasIdHubView from './components/OverseasIdHubView.vue'
 
 import './styles/tokens.css'
 import './styles/base.css'
@@ -36,5 +38,7 @@ export default {
     app.component('ClientDirectoryView', ClientDirectoryView)
     app.component('GuidesDirectoryView', GuidesDirectoryView)
     app.component('TroubleshootingDirectoryView', TroubleshootingDirectoryView)
+    app.component('QuestionHubView', QuestionHubView)
+    app.component('OverseasIdHubView', OverseasIdHubView)
   }
 } satisfies Theme

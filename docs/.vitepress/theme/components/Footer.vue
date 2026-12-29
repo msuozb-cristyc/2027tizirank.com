@@ -23,9 +23,11 @@ const columns = [
     ]
   },
   {
-    title: '故障与安全',
+    title: '故障与专题',
     links: [
       { label: '故障排查中心', href: '/troubleshooting/' },
+      { label: '问题知识库', href: '/questions/' },
+      { label: '海外 ID 专题中心', href: '/overseas-id/' },
       { label: '网络技术与避坑', href: '/safety/' },
       { label: '最新动态 News', href: '/news/' },
       { label: '优惠码核验', href: '/coupons/' }

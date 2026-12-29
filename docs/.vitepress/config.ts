@@ -96,7 +96,20 @@ export default defineConfig({
       linux: 'Linux',
       advanced: '通用进阶',
       subscription: '订阅与配置',
-      network: '网络连接'
+      network: '网络连接',
+      questions: '问题库中心',
+      beginner: '新手入门',
+      airport: '机场选购',
+      streaming: '流媒体问题',
+      security: '安全与隐私',
+      'overseas-id': '海外 ID 专题',
+      'apple-id': '海外 Apple ID',
+      'us-apple-id': '美区 Apple ID',
+      'jp-apple-id': '日区 Apple ID',
+      'hk-apple-id': '港区 Apple ID',
+      'account-security': '账号安全',
+      payment: '付款与礼品卡',
+      'google-account': 'Google 账号'
     }
 
     // Structured data: Organization & WebSite on homepage, BreadcrumbList + Article on inner pages

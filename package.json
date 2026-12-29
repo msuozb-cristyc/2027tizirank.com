@@ -15,6 +15,7 @@
     "audit:content": "tsx scripts/content-audit.ts",
     "audit:phase09": "tsx scripts/phase09-audit.ts",
     "audit:phase10": "tsx scripts/phase10-audit.ts",
+    "audit:v2": "tsx scripts/v2-expansion-audit.ts",
     "indexnow:submit": "tsx scripts/indexnow-submit.ts",
     "check": "npm run validate:data && npm run audit:seo && npm run audit:links",
     "build:all": "npm run check && npm run build && npm run search"
