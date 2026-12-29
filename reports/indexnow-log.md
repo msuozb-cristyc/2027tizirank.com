@@ -11,3 +11,5 @@
 | 2026-12-28T11:32:39.625Z | PASS (200) | 128 | 成功提交至 api.indexnow.org |
 | 2026-12-29T06:25:55.021Z | PASS (200) | 128 | 成功提交至 www.bing.com/indexnow |
 | 2026-12-29T06:25:55.021Z | PASS (200) | 128 | 成功提交至 api.indexnow.org/indexnow |
+| 2026-12-29T07:32:22.408Z | PASS (200) | 70 | 成功提交至 www.bing.com/indexnow |
+| 2026-12-29T07:32:22.408Z | PASS (200) | 70 | 成功提交至 api.indexnow.org/indexnow |
