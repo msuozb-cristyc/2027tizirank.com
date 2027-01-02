@@ -1,21 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="2027 TiziRank Logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-label="梯子榜 2027 TiziRank Logo">
   <defs>
-    <linearGradient id="tr-jelly-bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#262626"/>
-      <stop offset="100%" stop-color="#0D0D0D"/>
+    <linearGradient id="obsidianBg" x1="48" y1="24" x2="464" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="48%" stop-color="#111113"/>
+      <stop offset="100%" stop-color="#050506"/>
     </linearGradient>
-    <linearGradient id="tr-sheen" x1="6" y1="2" x2="28" y2="22" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    <linearGradient id="goldRim" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="goldBars" x1="256" y1="92" x2="420" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="180" cy="110" r="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="370" cy="140" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="40" height="40" rx="13" fill="url(#tr-jelly-bg)"/>
-  <rect x="1" y="1" width="38" height="38" rx="12" fill="url(#tr-sheen)"/>
-  <!-- Minimalist TR monogram + ascending ranking bars -->
-  <path d="M9.5 13.5H20.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M15 13.5V27.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M22.5 27.5V19.5C22.5 17.8431 23.8431 16.5 25.5 16.5H28.5C30.1569 16.5 31.5 17.8431 31.5 19.5V19.5C31.5 21.1569 30.1569 22.5 28.5 22.5H22.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M27.2 22.5L31 27.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
-  <!-- Subtle rank podium dot -->
-  <circle cx="29.5" cy="11.5" r="2" fill="#FFFFFF" fill-opacity="0.88"/>
+
+  <!-- Outer Obsidian Squircle -->
+  <rect x="16" y="16" width="480" height="480" rx="120" fill="url(#obsidianBg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="120" fill="url(#topGlow)"/>
+  <rect x="16" y="16" width="480" height="480" rx="120" fill="url(#goldGlow)"/>
+  <!-- Metallic Champagne-Gold Rim -->
+  <rect x="24" y="24" width="464" height="464" rx="112" stroke="url(#goldRim)" stroke-width="14"/>
+
+  <!-- Ascending Golden Ranking Bars (Top Crown Signal) -->
+  <rect x="278" y="150" width="26" height="44" rx="10" fill="url(#goldBars)" fill-opacity="0.72"/>
+  <rect x="318" y="128" width="26" height="66" rx="10" fill="url(#goldBars)" fill-opacity="0.88"/>
+  <rect x="358" y="102" width="28" height="92" rx="11" fill="url(#goldBars)"/>
+
+  <!-- Sculpted Architectural White "T" -->
+  <path d="M98 148H254" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round"/>
+  <path d="M176 148V382" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round"/>
+
+  <!-- Sculpted Architectural White "R" -->
+  <path d="M276 382V232H344C380 232 406 254 406 286C406 318 380 340 344 340H276" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M342 340L402 382" stroke="url(#goldBars)" stroke-width="40" stroke-linecap="round"/>
 </svg>

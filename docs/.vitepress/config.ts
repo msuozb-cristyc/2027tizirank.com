@@ -19,7 +19,13 @@ export default defineConfig({
     hostname: SITE_URL
   },
   head: [
+    ['link', { rel: 'icon', href: '/favicon.ico', sizes: 'any' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '48x48', href: '/favicon-48x48.png' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '96x96', href: '/favicon-96x96.png' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/favicon-192x192.png' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
+    ['link', { rel: 'manifest', href: '/site.webmanifest' }],
     ['meta', { name: 'keywords', content: '梯子推荐,2027梯子推荐,梯子权威排名榜单,梯子选购指南,梯子榜' }],
     ['meta', { name: 'theme-color', content: '#F7F7F6' }],
     ['meta', { property: 'og:site_name', content: `${SITE_NAME} (${SITE_NAME_EN})` }],
@@ -60,7 +66,7 @@ export default defineConfig({
     heads.push(['link', { rel: 'canonical', href: canonicalUrl }])
     heads.push(['meta', { name: 'robots', content: 'index, follow, max-image-preview:large' }])
     heads.push(['meta', { property: 'og:url', content: canonicalUrl }])
-    heads.push(['meta', { property: 'og:image', content: `${SITE_URL}/logo.svg` }])
+    heads.push(['meta', { property: 'og:image', content: `${SITE_URL}/logo-512.png` }])
 
     const pageTitle = pageData.frontmatter.title || pageData.title || SITE_NAME
     const pageDesc =
@@ -186,7 +192,7 @@ export default defineConfig({
             url: SITE_URL,
             logo: {
               '@type': 'ImageObject',
-              url: `${SITE_URL}/logo.svg`
+              url: `${SITE_URL}/logo-512.png`
             }
           }
         })
