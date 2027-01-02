@@ -14,6 +14,8 @@ const meta = computed(() => {
     新加坡: { code: 'SG', short: '新' },
     美国: { code: 'US', short: '美' },
     韩国: { code: 'KR', short: '韩' },
+    菲律宾: { code: 'PH', short: '菲' },
+    土耳其: { code: 'TR', short: '土' },
     英国: { code: 'GB', short: '英' },
     德国: { code: 'DE', short: '德' }
   }
@@ -77,6 +79,23 @@ const meta = computed(() => {
       <rect x="0.35" y="0.35" width="19.3" height="13.3" rx="1.7" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="0.7"/>
       <circle cx="10" cy="7" r="3.2" fill="#CD2E3A"/>
       <path d="M6.8 7a3.2 3.2 0 0 0 6.4 0a1.6 1.6 0 0 1-3.2 0a1.6 1.6 0 0 0-3.2 0z" fill="#0047A0"/>
+    </svg>
+
+    <svg v-else-if="meta.code === 'PH'" viewBox="0 0 20 14" width="16" height="11" class="tz-flag-svg" aria-hidden="true">
+      <rect width="20" height="7" fill="#0038A8"/>
+      <rect y="7" width="20" height="7" fill="#CE1126"/>
+      <polygon points="0,0 9,7 0,14" fill="#FFFFFF"/>
+      <circle cx="3.1" cy="7" r="1.45" fill="#FCD116"/>
+      <circle cx="1.2" cy="2.3" r="0.55" fill="#FCD116"/>
+      <circle cx="1.2" cy="11.7" r="0.55" fill="#FCD116"/>
+      <circle cx="7.1" cy="7" r="0.55" fill="#FCD116"/>
+    </svg>
+
+    <svg v-else-if="meta.code === 'TR'" viewBox="0 0 20 14" width="16" height="11" class="tz-flag-svg" aria-hidden="true">
+      <rect width="20" height="14" rx="2" fill="#E30A17"/>
+      <circle cx="8.2" cy="7" r="3.4" fill="#FFFFFF"/>
+      <circle cx="9.2" cy="7" r="2.75" fill="#E30A17"/>
+      <polygon points="12.5,5.3 13.0,6.6 14.4,6.6 13.3,7.4 13.7,8.7 12.5,7.9 11.4,8.7 11.8,7.4 10.7,6.6 12.0,6.6" fill="#FFFFFF"/>
     </svg>
 
     <svg v-else-if="meta.code === 'GB'" viewBox="0 0 20 14" width="16" height="11" class="tz-flag-svg" aria-hidden="true">

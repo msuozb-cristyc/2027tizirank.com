@@ -15,15 +15,15 @@ const isScrolled = ref(false)
 
 const navItems = [
   { label: '首页', href: '/' },
+  { label: '梯子推荐', href: '/recommendations/' },
   { label: '梯子排行', href: '/rankings/', hasMega: true, hot: true },
-  { label: '品牌评测', href: '/brands/' },
+  { label: '品牌档案', href: '/brands/' },
   { label: '套餐价格', href: '/plans/' },
-  { label: 'AI 专题', href: '/ai/' },
-  { label: '客户端', href: '/clients/' },
+  { label: '知识中心', href: '/knowledge/' },
   { label: '教程中心', href: '/guides/' },
-  { label: '故障排查', href: '/troubleshooting/' },
-  { label: '问题库', href: '/questions/' },
-  { label: '海外 ID', href: '/overseas-id/' }
+  { label: 'FAQ', href: '/faq/' },
+  { label: 'AI 专题', href: '/ai/' },
+  { label: '客户端', href: '/clients/' }
 ]
 
 function isActive(href: string): boolean {

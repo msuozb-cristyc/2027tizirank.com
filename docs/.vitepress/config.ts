@@ -110,7 +110,10 @@ export default defineConfig({
       'hk-apple-id': '港区 Apple ID',
       'account-security': '账号安全',
       payment: '付款与礼品卡',
-      'google-account': 'Google 账号'
+      'google-account': 'Google 账号',
+      recommendations: '梯子推荐',
+      knowledge: '知识中心',
+      faq: 'FAQ 知识中心'
     }
 
     // Structured data: Organization & WebSite on homepage, BreadcrumbList + Article on inner pages

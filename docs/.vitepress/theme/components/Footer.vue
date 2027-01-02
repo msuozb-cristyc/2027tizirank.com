@@ -3,8 +3,9 @@ const columns = [
   {
     title: '榜单与评测',
     links: [
+      { label: '梯子推荐选购指南', href: '/recommendations/' },
       { label: '2027 总排行榜', href: '/rankings/' },
-      { label: '年度综合榜', href: '/rankings/2027/' },
+      { label: '2027梯子推荐专题', href: '/rankings/2027/' },
       { label: '品牌评测档案', href: '/brands/' },
       { label: '品牌横向对比', href: '/compare/' },
       { label: '套餐价格数据库', href: '/plans/' },
@@ -14,10 +15,10 @@ const columns = [
   {
     title: '专题与资源',
     links: [
+      { label: '知识中心', href: '/knowledge/' },
+      { label: 'FAQ 60题知识库', href: '/faq/' },
       { label: 'AI 专题中心', href: '/ai/' },
-      { label: 'ChatGPT 指南', href: '/ai/chatgpt/' },
-      { label: 'Claude 指南', href: '/ai/claude/' },
-      { label: 'Gemini 指南', href: '/ai/gemini/' },
+      { label: 'ChatGPT / Claude / Gemini', href: '/ai/chatgpt/' },
       { label: '客户端资源中心', href: '/clients/' },
       { label: '使用教程中心', href: '/guides/' }
     ]

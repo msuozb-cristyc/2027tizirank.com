@@ -13,6 +13,7 @@ updatedAt: 2026-12-28
 
 ## 深度专题教程与排障
 
+- [AI 工具全量分类索引页](/ai/tools/)
 - [ChatGPT 使用指南与常见问题](/ai/chatgpt/)
 - [Claude 使用指南与风控注意事项](/ai/claude/)
 - [Gemini 使用指南与地区配置](/ai/gemini/)

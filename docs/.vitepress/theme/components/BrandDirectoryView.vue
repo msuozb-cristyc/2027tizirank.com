@@ -218,7 +218,7 @@ async function copyCoupon(brand: BrandRecord) {
         <div class="tz-lib-specs">
           <div class="tz-lib-flags" aria-label="主要节点地区">
             <RegionFlag
-              v-for="region in brand.regions.slice(0, 6)"
+              v-for="region in (brand.featured ? brand.regions : brand.regions.slice(0, 5))"
               :key="region"
               :region="region"
               compact
