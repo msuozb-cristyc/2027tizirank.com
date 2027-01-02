@@ -2,20 +2,25 @@
 import { ref, computed } from 'vue'
 import { Shuffle, ExternalLink, Copy, Check, ArrowRight, ShieldCheck } from 'lucide-vue-next'
 import { BRANDS } from '@data/brands'
+import { computeNormalizedScore } from '@/utils/ranking'
 import { pickAffiliateUrl, handleAffiliateClick } from '@/utils/affiliate'
 import RegionFlag from './RegionFlag.vue'
 
 const featuredBrand = computed(() => BRANDS.find((b) => b.featured))
-const copied = ref(false)
+const featuredScore = computed(() =>
+  featuredBrand.value ? computeNormalizedScore(featuredBrand.value.dimensions).score : null
+)
+const copiedCode = ref<string | null>(null)
 
-async function copyCode() {
-  if (!featuredBrand.value?.couponCode) return
+async function copyCode(code: string) {
   try {
-    await navigator.clipboard.writeText(featuredBrand.value.couponCode)
-    copied.value = true
-    setTimeout(() => (copied.value = false), 1800)
+    await navigator.clipboard.writeText(code)
+    copiedCode.value = code
+    setTimeout(() => {
+      if (copiedCode.value === code) copiedCode.value = null
+    }, 1800)
   } catch {
-    copied.value = false
+    copiedCode.value = null
   }
 }
 </script>
@@ -34,7 +39,8 @@ async function copyCode() {
         />
         <div>
           <div class="tz-fb-badges">
-            <span class="tz-fb-tag-light">2027 全站唯一主推</span>
+            <span class="tz-fb-tag-light">★ 2027 全站唯一主推</span>
+            <span v-if="featuredScore !== null" class="tz-fb-tag-score tz-num">综合评分 {{ featuredScore.toFixed(1) }} / 100</span>
             <span class="tz-fb-tag-ghost">3 入口随机分流防失联</span>
           </div>
           <h3 class="tz-fb-name">
@@ -53,7 +59,7 @@ async function copyCode() {
           @click="handleAffiliateClick(featuredBrand, $event)"
         >
           <Shuffle :size="15" />
-          <span>前往边缘节点官网（随机入口）</span>
+          <span>官网直达（随机防失联入口）</span>
           <ExternalLink :size="14" />
         </a>
         <a :href="`/brands/${featuredBrand.slug}/`" class="tz-fb-secondary-btn">
@@ -77,16 +83,27 @@ async function copyCode() {
         </span>
       </div>
 
-      <button
-        v-if="featuredBrand.couponCode"
-        type="button"
-        class="tz-fb-coupon"
-        @click="copyCode"
-      >
-        <span>参考优惠码：<strong>{{ featuredBrand.couponCode }}</strong></span>
-        <Check v-if="copied" :size="14" />
-        <Copy v-else :size="14" />
-      </button>
+      <div class="tz-fb-coupons">
+        <button
+          v-if="featuredBrand.couponCode"
+          type="button"
+          class="tz-fb-coupon"
+          @click="copyCode(featuredBrand.couponCode)"
+        >
+          <span>年付/不限时8折码：<strong>{{ featuredBrand.couponCode }}</strong></span>
+          <Check v-if="copiedCode === featuredBrand.couponCode" :size="14" />
+          <Copy v-else :size="14" />
+        </button>
+        <button
+          type="button"
+          class="tz-fb-coupon"
+          @click="copyCode('by668')"
+        >
+          <span>极界标准8折码：<strong>by668</strong></span>
+          <Check v-if="copiedCode === 'by668'" :size="14" />
+          <Copy v-else :size="14" />
+        </button>
+      </div>
     </div>
   </div>
 </template>
@@ -136,10 +153,26 @@ async function copyCode() {
 .tz-fb-tag-light {
   padding: 3px 11px;
   border-radius: 999px;
-  background: #FFFFFF;
-  color: #111111;
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  color: #FFFFFF;
   font-size: 0.72rem;
   font-weight: 800;
+}
+
+.tz-fb-tag-score {
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: rgba(252, 211, 77, 0.16);
+  border: 1px solid rgba(252, 211, 77, 0.45);
+  color: #FCD34D;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.tz-fb-coupons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .tz-fb-tag-ghost {
