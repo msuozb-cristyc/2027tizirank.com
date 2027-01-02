@@ -4,6 +4,7 @@ import { ExternalLink, Shuffle, Copy, Check, ShieldCheck, AlertCircle, Layers, G
 import { BRANDS } from '@data/brands'
 import { PLANS } from '@data/plans'
 import {
+  computeNormalizedScore,
   computeMonthlyEquivalent,
   computeCostPer100GB,
   formatBillingCycle,
@@ -11,6 +12,7 @@ import {
 } from '@/utils/ranking'
 import { pickAffiliateUrl, handleAffiliateClick } from '@/utils/affiliate'
 import RegionFlag from './RegionFlag.vue'
+import RadarChart from './RadarChart.vue'
 
 const props = defineProps<{
   slug: string
@@ -18,6 +20,8 @@ const props = defineProps<{
 
 const copied = ref(false)
 const brand = computed(() => BRANDS.find((b) => b.slug === props.slug))
+const brandIndex = computed(() => BRANDS.findIndex((b) => b.slug === props.slug) + 1)
+const scoreInfo = computed(() => computeNormalizedScore(brand.value?.dimensions ?? []))
 const brandPlans = computed(() => PLANS.filter((p) => p.brandId === brand.value?.id && p.auditStatus === 'PUBLISHED'))
 const hasRandomUrls = computed(() => (brand.value?.promotionUrls?.length ?? 0) > 1)
 
@@ -80,6 +84,47 @@ async function copyCoupon() {
         <a href="/compare/" class="tz-btn tz-btn-soft">加入横向对比</a>
       </div>
     </div>
+
+    <!-- Six-Dimension Rating & Radar Panel -->
+    <section v-if="scoreInfo.score !== null" class="tz-bp-score-panel jelly-panel">
+      <div class="tz-bp-score-left">
+        <div class="tz-bp-score-header">
+          <div>
+            <span class="tz-pill tz-pill-dark">六维综合评分</span>
+            <h2>综合评定与维度雷达</h2>
+          </div>
+          <div class="tz-bp-total-badge" :class="{ 'is-featured': brand.featured }">
+            <span class="tz-bp-total-rank tz-num">TOP #{{ brandIndex }}</span>
+            <strong class="tz-bp-total-num tz-num">{{ scoreInfo.score.toFixed(1) }}</strong>
+            <span class="tz-bp-total-max">/ 100 分</span>
+          </div>
+        </div>
+
+        <div class="tz-bp-dim-list">
+          <div v-for="dim in scoreInfo.validDimensions" :key="dim.key" class="tz-bp-dim-item">
+            <div class="tz-bp-dim-top">
+              <span class="tz-bp-dim-label">{{ dim.label }} <small>权重 {{ Math.round(dim.weight * 100) }}%</small></span>
+              <strong class="tz-bp-dim-val tz-num">{{ dim.score }} / 100</strong>
+            </div>
+            <div class="tz-bp-dim-bar">
+              <div
+                class="tz-bp-dim-fill"
+                :class="{ 'is-featured': brand.featured }"
+                :style="{ width: `${dim.score}%` }"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="tz-bp-score-footnote">
+          评定口径：依据 {{ brand.lastUpdated }} 品牌架构规格、套餐周期与性价比、1× 倍率透明性、地区覆盖及客户端生态加权归一化得出（非单次测速跑分）。
+        </p>
+      </div>
+
+      <div class="tz-bp-score-right">
+        <RadarChart :dimensions="brand.dimensions" :size="260" />
+      </div>
+    </section>
 
     <!-- Key Specs Matrix -->
     <div class="tz-bp-specs">
@@ -243,6 +288,131 @@ async function copyCoupon() {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
+}
+
+.tz-bp-score-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.85fr);
+  gap: 24px;
+  padding: 24px 28px;
+  align-items: center;
+}
+
+.tz-bp-score-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.tz-bp-score-header h2 {
+  margin: 8px 0 0 !important;
+  font-size: 1.25rem;
+}
+
+.tz-bp-total-badge {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 18px;
+  background: var(--color-dark);
+  color: #FFFFFF;
+}
+
+.tz-bp-total-badge.is-featured {
+  background: linear-gradient(135deg, #1E1912 0%, #3A270B 100%);
+  color: #FCD34D;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+.tz-bp-total-rank {
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.tz-bp-total-num {
+  font-size: 1.75rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.tz-bp-total-max {
+  font-size: 0.78rem;
+  opacity: 0.78;
+}
+
+.tz-bp-dim-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.tz-bp-dim-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.84rem;
+  margin-bottom: 5px;
+}
+
+.tz-bp-dim-label {
+  color: var(--color-dark);
+  font-weight: 650;
+}
+
+.tz-bp-dim-label small {
+  color: var(--color-muted);
+  font-weight: 500;
+  margin-left: 4px;
+}
+
+.tz-bp-dim-val {
+  font-size: 0.84rem;
+  color: var(--color-dark);
+}
+
+.tz-bp-dim-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--color-surface-soft);
+  overflow: hidden;
+}
+
+.tz-bp-dim-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #3A3A38 0%, #111110 100%);
+}
+
+.tz-bp-dim-fill.is-featured {
+  background: linear-gradient(90deg, #F59E0B 0%, #D97706 100%);
+}
+
+.tz-bp-score-footnote {
+  margin: 14px 0 0 !important;
+  font-size: 0.76rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.tz-bp-score-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border-radius: 20px;
+  background: var(--color-bg);
+}
+
+@media (max-width: 820px) {
+  .tz-bp-score-panel {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
 }
 
 .tz-bp-specs {

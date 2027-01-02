@@ -12,7 +12,7 @@ import {
 } from 'lucide-vue-next'
 import { BRANDS } from '@data/brands'
 import { PLANS } from '@data/plans'
-import { getPublishedBrands, getBrandLowestMonthlyPrice } from '@/utils/ranking'
+import { getPublishedBrands, getBrandLowestMonthlyPrice, computeNormalizedScore } from '@/utils/ranking'
 import { pickAffiliateUrl, handleAffiliateClick } from '@/utils/affiliate'
 import type { BrandRecord } from '@/types'
 import RegionFlag from './RegionFlag.vue'
@@ -91,6 +91,11 @@ const filteredBrands = computed(() => {
     return true
   })
 })
+
+function getBrandScore(brand: BrandRecord): string | null {
+  const s = computeNormalizedScore(brand.dimensions).score
+  return s !== null ? s.toFixed(1) : null
+}
 
 function formatStartPrice(brand: BrandRecord): string {
   const low = getBrandLowestMonthlyPrice(brand.id, PLANS)
@@ -180,6 +185,9 @@ async function copyCoupon(brand: BrandRecord) {
             <div class="tz-lib-titles">
               <div class="tz-lib-name-row">
                 <a :href="`/brands/${brand.slug}/`" class="tz-lib-name">{{ brand.name }}</a>
+                <span v-if="getBrandScore(brand)" class="tz-lib-score-pill tz-num" :class="{ 'is-featured': brand.featured }">
+                  {{ getBrandScore(brand) }} 分
+                </span>
                 <span v-if="brand.featured" class="tz-lib-featured-pill">
                   <Sparkles :size="10" /> 主推
                 </span>
@@ -483,6 +491,23 @@ async function copyCoupon(brand: BrandRecord) {
   color: #FFFFFF;
   font-size: 0.66rem;
   font-weight: 750;
+}
+
+.tz-lib-score-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #171717;
+  color: #FFFFFF;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.tz-lib-score-pill.is-featured {
+  background: linear-gradient(135deg, #1E1912 0%, #3A270B 100%);
+  color: #FCD34D;
+  border: 1px solid rgba(245, 158, 11, 0.45);
 }
 
 .tz-lib-obs-pill {

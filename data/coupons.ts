@@ -1,118 +1,38 @@
 import type { CouponRecord } from '../src/types'
 
 /**
- * 2027 TiziRank 优惠码数据库
- * 实际折扣比例与适用周期请以各品牌官网结账页实时校验为准。
+ * 2027 TiziRank 优惠码数据库（2026-12-31 整理版）
+ * 仅收录来源明确记录的优惠码；实际适用范围与折扣以结算页实时显示为准。
  */
 export const COUPONS: CouponRecord[] = [
   {
-    couponId: 'cp-edgenova',
+    couponId: 'cp-edgenova-xk808',
     brandId: 'edgenova',
     code: 'xk808',
-    discountLabel: '全站主推 · 8折参考码',
-    scope: '结账时输入，具体适用周期以边缘节点官网结账页为准',
+    discountLabel: '唯一主推 · 8折优惠码',
+    scope: '2026-12-31 后台截图显示适用于「永久不限时 200G」与「限时年付」，立享 8 折',
     sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
+    lastVerified: '2026-12-31',
     auditStatus: 'PUBLISHED'
   },
   {
-    couponId: 'cp-jilianyun',
-    brandId: 'jilianyun',
-    code: 'JLY888',
-    discountLabel: '官网活动优惠码',
-    scope: '适用周期以极连云官网结账页实时校验为准',
+    couponId: 'cp-edgenova-by668',
+    brandId: 'edgenova',
+    code: 'by668',
+    discountLabel: '标准套餐 · 8折优惠码',
+    scope: '2026-12-31 后台截图显示适用于「极界·标准套餐」，立享 8 折',
     sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
-    auditStatus: 'PUBLISHED'
-  },
-  {
-    couponId: 'cp-guangnianti',
-    brandId: 'guangnianti',
-    code: 'GNT80',
-    discountLabel: '8折参考优惠码',
-    scope: '适用周期以光年梯官网结账页实时校验为准',
-    sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
-    auditStatus: 'PUBLISHED'
-  },
-  {
-    couponId: 'cp-sujie',
-    brandId: 'sujie',
-    code: 'sujie888',
-    discountLabel: '官网活动优惠码',
-    scope: '适用周期以速界官网结账页实时校验为准',
-    sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
-    auditStatus: 'PUBLISHED'
-  },
-  {
-    couponId: 'cp-kuaili',
-    brandId: 'kuaili',
-    code: 'kl888',
-    discountLabel: '官网活动优惠码',
-    scope: '适用周期以快狸官网结账页实时校验为准',
-    sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
+    lastVerified: '2026-12-31',
     auditStatus: 'PUBLISHED'
   },
   {
     couponId: 'cp-yunjiexian',
     brandId: 'yunjiexian',
     code: 'yjx888',
-    discountLabel: '7折参考优惠码',
-    scope: '适用周期以云界线官网结账页实时校验为准',
+    discountLabel: '月付首单 · 8折优惠码',
+    scope: '既有资料记录四档月付首单 8 折（性价包折后约 ¥15.91），以结算页为准',
     sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
-    auditStatus: 'PUBLISHED'
-  },
-  {
-    couponId: 'cp-dalaoyun',
-    brandId: 'dalaoyun',
-    code: 'dly88',
-    discountLabel: '7折参考优惠码',
-    scope: '适用周期以大佬云官网结账页实时校验为准',
-    sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
-    auditStatus: 'PUBLISHED'
-  },
-  {
-    couponId: 'cp-huanqiuti',
-    brandId: 'huanqiuti',
-    code: 'HQ66',
-    discountLabel: '7折参考优惠码',
-    scope: '适用周期以环球梯官网结账页实时校验为准',
-    sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
-    auditStatus: 'PUBLISHED'
-  },
-  {
-    couponId: 'cp-shandianshu',
-    brandId: 'shandianshu',
-    code: 'sd88',
-    discountLabel: '7折参考优惠码',
-    scope: '适用周期以闪电鼠官网结账页实时校验为准',
-    sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
-    auditStatus: 'PUBLISHED'
-  },
-  {
-    couponId: 'cp-liulianyun',
-    brandId: 'liulianyun',
-    code: 'll88',
-    discountLabel: '7折参考优惠码',
-    scope: '适用周期以榴莲云官网结账页实时校验为准',
-    sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
-    auditStatus: 'PUBLISHED'
-  },
-  {
-    couponId: 'cp-shenxing',
-    brandId: 'shenxing',
-    code: 'sx0077',
-    discountLabel: '7折参考优惠码',
-    scope: '适用周期以神行加速官网结账页实时校验为准',
-    sourceId: 'src-official-panel',
-    lastVerified: '2026-12-28',
+    lastVerified: '2026-12-31',
     auditStatus: 'PUBLISHED'
   }
 ]

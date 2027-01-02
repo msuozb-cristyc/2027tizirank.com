@@ -49,9 +49,10 @@ async function copyCoupon() {
     <div class="tz-rank-left" :class="{ 'is-top': brand.featured || rank === 1 }">
       <div class="tz-rank-num tz-num">#{{ rank }}</div>
       <div class="tz-rank-score-wrap">
-        <span class="tz-rank-score-label">{{ brand.featured ? '全站主推' : '评测状态' }}</span>
+        <span class="tz-rank-score-label">{{ scoreInfo.score !== null ? '综合评分' : (brand.featured ? '全站主推' : '评测状态') }}</span>
         <span class="tz-rank-score tz-num">
-          {{ scoreInfo.score !== null ? scoreInfo.score.toFixed(1) : (brand.featured ? '主推' : '已收录') }}
+          <template v-if="scoreInfo.score !== null">{{ scoreInfo.score.toFixed(1) }}<small class="tz-score-unit">/100</small></template>
+          <template v-else>{{ brand.featured ? '主推' : '已收录' }}</template>
         </span>
       </div>
     </div>
@@ -210,9 +211,17 @@ async function copyCoupon() {
 }
 
 .tz-rank-score {
-  font-size: 0.96rem;
-  font-weight: 800;
+  font-size: 1.08rem;
+  font-weight: 850;
   margin-top: 2px;
+  letter-spacing: -0.02em;
+}
+
+.tz-score-unit {
+  font-size: 0.65rem;
+  font-weight: 600;
+  opacity: 0.68;
+  margin-left: 1px;
 }
 
 .tz-rank-head {

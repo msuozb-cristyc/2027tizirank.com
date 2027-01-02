@@ -132,7 +132,7 @@ function resetFilters() {
             :class="{ 'is-active': sortBy === 'score' }"
             @click="sortBy = 'score'"
           >
-            默认推荐
+            综合评分
           </button>
           <button
             type="button"
