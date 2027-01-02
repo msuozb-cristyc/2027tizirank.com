@@ -19,12 +19,16 @@ updatedAt: 2027-01-02
 - [2027梯子推荐避坑指南：购买之前需要了解的事项](/knowledge/2027-tizi-pitfalls-guide/) — 识别低价跑路信号、虚假带宽与高倍率套路
 
 ### 套餐、倍率与服务条款
+- [不同预算如何选择梯子？2027年分层预算选购指南](/knowledge/budget-selection-guide/) — 按百元年付、¥12–¥20 月付、主力专线与备用包四档实算选型
+- [100GB和200GB流量有什么区别？2027梯子流量实算指南](/knowledge/100gb-vs-200gb-traffic/) — 办公、AI 编程、4K 流媒体与多端场景的真实月消耗测算
 - [梯子流量倍率是什么？2027套餐计算指南](/knowledge/traffic-multiplier-guide/) — 用 0.8×、1×、3× 真实档位算清实际可用流量与单价
 - [购买梯子前应该核对哪些服务条款？](/knowledge/pre-purchase-terms-checklist/) — 退款规则、设备并发限制、流量重置与公平使用条款核查表
 - [梯子月付、季付、年付有什么区别？](/guides/basics/plan-selection/) — 周期折扣与试错成本的理性权衡
 
 ### 线路架构、节点与故障排查
 - [IPLC、IEPL、BGP 线路有什么区别？](/safety/iepl-vs-iplc/) — 跨境传输路径、晚高峰拥堵成因与常见宣传辨析
+- [梯子节点数量多是否意味着更好？节点质量与冗余判断](/knowledge/more-nodes-better-or-not/) — 区分真实冗余与同 IP 凑数，避开客户端规则膨胀
+- [如何选择主用和备用梯子服务？2027双线路冗余配置方案](/knowledge/main-and-backup-strategy/) — 异构线路搭配与月付＋不限时备用包的成本控制
 - [梯子节点地区怎么选？香港、日本、新加坡和美国线路解析](/guides/basics/node-and-route/) — 按 AI、流媒体、开发与办公场景匹配落地地区
 - [梯子连接失败怎么办？常见问题排查指南](/knowledge/connection-failed-guide/) — 覆盖 Windows、macOS、iPhone 与 Android 的跨平台定位路径
 

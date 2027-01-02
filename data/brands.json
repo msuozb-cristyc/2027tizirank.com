@@ -1,0 +1,573 @@
+[
+  {
+    "brand_id": "edgenova",
+    "brand_name": "边缘节点",
+    "english_name": "EdgeNova",
+    "featured": true,
+    "logo": "/images/brands/edgenova.webp",
+    "description": "多地区网络订阅服务，产品资料列有 IPLC 专线、全节点 1× 流量倍率、不限设备数、原生 IP 与智能分流。常规覆盖港/台/日/新/美/韩，2026-12-31 最新公告新增菲律宾（PH）与土耳其（TR）节点；提供永久不限时 200G、极界标准月付与限时年付三类方案。",
+    "monthly_price": 23.5,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 89,
+    "traffic": "200GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IPLC",
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "菲律宾",
+      "土耳其"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux",
+      "Router"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "source_url": "https://2027tizirank.com/brands/edgenova/",
+    "last_verified": "2026-12-31",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "brand_id": "jilianyun",
+    "brand_name": "极连云",
+    "english_name": "JilianCloud",
+    "featured": false,
+    "logo": "/images/brands/jilianyun.webp",
+    "description": "品牌资料列有 IPLC 专线、全节点 1× 流量倍率、不限设备与原生 IP。地区覆盖港/台/日/新/美/泰/德/法/英/土/马/韩 12 个常用区域，月/季/半年/年付四周期齐全，档位覆盖 100GB 至 1000GB/月。",
+    "monthly_price": 18,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": null,
+    "traffic": "100GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IPLC",
+      "BGP"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "既有服务规则明确注明不支持退款，建议先购基础月付测试",
+    "official_url": "https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5",
+    "source_url": "https://2027tizirank.com/brands/jilianyun/",
+    "last_verified": "2026-12-31",
+    "verification_status": "PARTIAL"
+  },
+  {
+    "brand_id": "guangnianti",
+    "brand_name": "光年梯",
+    "english_name": "Lightyear",
+    "featured": false,
+    "logo": "/images/brands/guangnianti.webp",
+    "description": "品牌资料列有 IPLC、全节点 1× 流量倍率、不限设备与原生 IP，覆盖港/台/日/新/马/美，兼容 Clash / Shadowrocket / sing-box 全平台。除 ¥89 限时年付与四档常规周期外，另提供 IEPL 独享私人专线定制。",
+    "monthly_price": 18,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 89,
+    "traffic": "50GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IPLC",
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux",
+      "Router"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "既有服务规则注明开通后不退款，且未提供一次性不限时小流量包",
+    "official_url": "https://vip01.gntvipaff.cc/#/?code=Clci9BtX",
+    "source_url": "https://2027tizirank.com/brands/guangnianti/",
+    "last_verified": "2026-12-31",
+    "verification_status": "PARTIAL"
+  },
+  {
+    "brand_id": "yunjing",
+    "brand_name": "云镜",
+    "english_name": "Cloud Mirror",
+    "featured": false,
+    "logo": "/images/brands/yunjing.svg",
+    "description": "公开资料介绍采用 AnyTLS 协议，节点覆盖港/台/日/新/美，支持 5 台设备同时在线，套餐标示 1000 Mbps。提供 Air 一次性 ¥59（180GiB）及 Core/Prime/Ultra 周期方案，Core 节点 0.8× 倍率、Pro 节点 3.0× 倍率。",
+    "monthly_price": 18,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": null,
+    "traffic": "180GB",
+    "traffic_multiplier": "Core 0.8× / Pro 3.0×",
+    "routes": [
+      "CN2",
+      "BGP",
+      "Relay"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "device_limit": "5 台",
+    "refund_policy": "Pro 节点为 3.0× 倍率需注意实际扣量；支持 5 台设备同时在线；后台显示不提供退款",
+    "official_url": "https://invite.yunjingvip.com/#/register?code=kNxx9IBJ",
+    "source_url": "https://2027tizirank.com/brands/yunjing/",
+    "last_verified": "2026-12-31",
+    "verification_status": "PARTIAL"
+  },
+  {
+    "brand_id": "yuntu",
+    "brand_name": "云图",
+    "english_name": "CloudAtlas",
+    "featured": false,
+    "logo": "/images/brands/yuntu.png",
+    "description": "2026 年上线的网络订阅品牌，公开资料记录采用 AnyTLS 协议、全节点 1× 倍率、5 台设备同时在线，覆盖港/台/日/新/美/德/印/泰/马/澳/巴/意/墨 13 个地区。提供岚图/梦图/星图多周期方案与一次性 50GB/100GB 流量包。",
+    "monthly_price": 20,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": null,
+    "traffic": "150GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "Relay",
+      "BGP"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Router"
+    ],
+    "device_limit": "5 台",
+    "refund_policy": "限制 5 台设备同时在线；虚拟商品售出不退款；公开资料未明确披露底层传输线路类型",
+    "official_url": "https://super.ytjcok.org/#/register?code=75w0GoY2",
+    "source_url": "https://2027tizirank.com/brands/yuntu/",
+    "last_verified": "2026-12-31",
+    "verification_status": "PARTIAL"
+  },
+  {
+    "brand_id": "sujie",
+    "brand_name": "速界",
+    "english_name": "SpeedWorld",
+    "featured": false,
+    "logo": "/images/brands/sujie.webp",
+    "description": "品牌资料列有 IPLC 专线、全节点 1× 流量倍率、原生 IP、不限设备与智能分流，极速版资料列有 68 个节点，覆盖港/台/日/新/美/韩等地区。提供 ¥15 单月试用、极速版 130GB 与跃迁版 1000GB 全周期方案。",
+    "monthly_price": 15,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": null,
+    "traffic": "50GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IPLC",
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Router"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY",
+    "source_url": "https://2027tizirank.com/brands/sujie/",
+    "last_verified": "2026-12-31",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "brand_id": "kuaili",
+    "brand_name": "快狸",
+    "english_name": "KuaiLi",
+    "featured": false,
+    "logo": "/images/brands/kuaili.webp",
+    "description": "品牌资料列有 IEPL 专线、全节点 1× 倍率、每 30 天刷新、原生 IP 与不限设备数。地区覆盖港/台/日/新/美/马/英/法/德/土/泰/巴 12 区域，档位从 ¥15 月狸小包与 ¥120 森狸年付一直覆盖到 1000GB 顶配版。",
+    "monthly_price": 15,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 120,
+    "traffic": "50GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://yj2081.kuailiaff.com/#/register?code=531W9eSU",
+    "source_url": "https://2027tizirank.com/brands/kuaili/",
+    "last_verified": "2026-12-31",
+    "verification_status": "PARTIAL"
+  },
+  {
+    "brand_id": "shunyun",
+    "brand_name": "瞬云",
+    "english_name": "Shunyun (SYCloud)",
+    "featured": false,
+    "logo": "/images/brands/shunyun.png",
+    "description": "2026 年出现的网络订阅服务品牌，公开资料记录协议涵盖 VLESS / Trojan / AnyTLS，约 30–40 个节点覆盖港/台/日/新/美/英/荷/印/韩/德 10 个地区。提供 ¥99 限时年付、行者/縱橫/凌霄周期方案及 2000GB/5000GB 超大不限时流量包。",
+    "monthly_price": 18,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 99,
+    "traffic": "59GB",
+    "traffic_multiplier": "以官网节点标注为准",
+    "routes": [
+      "Relay",
+      "BGP"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "周期套餐卡片注明仅限个人使用（不限时包记录 5 台设备）；面板注明不支持退换与退款",
+    "official_url": "https://ddd.jichang.best/#/register?code=M4UujXjz",
+    "source_url": "https://2027tizirank.com/brands/shunyun/",
+    "last_verified": "2026-12-31",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "brand_id": "kunpeng",
+    "brand_name": "鲲鹏加速",
+    "english_name": "Kunpeng (鲲鹏展翅)",
+    "featured": false,
+    "logo": "/images/brands/kunpeng.svg",
+    "description": "2026 年出现的网络订阅服务品牌（后台站点名鲲鹏展翅），公开资料记录全站 1.0 倍率、Shadowsocks / VLESS 协议，覆盖港/台/日/新/美（15+ 节点）。主打 ¥12/月（99GB）低门槛月付，支持微信与支付宝付款。",
+    "monthly_price": 12,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": null,
+    "traffic": "99GB",
+    "traffic_multiplier": "全站 1.0×",
+    "routes": [
+      "Relay",
+      "BGP"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux"
+    ],
+    "device_limit": "5 台",
+    "refund_policy": "季/半年/年付按月折算无折扣，直接按月付更灵活；数字虚拟商品售出不退换；节点数 15+ 相对精简",
+    "official_url": "https://kunpengjiasu.com/#/register?code=ZXXratoj",
+    "source_url": "https://2027tizirank.com/brands/kunpeng/",
+    "last_verified": "2026-12-31",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "brand_id": "yunjiexian",
+    "brand_name": "云界线",
+    "english_name": "YunJieXian",
+    "featured": false,
+    "logo": "/images/brands/yunjiexian.webp",
+    "description": "品牌资料列有 1× 流量倍率、不限设备、不限速、每 30 天刷新及约 60 个节点（覆盖港/台/新/美/日），旗舰档另列 BGP 多线与 IEPL 内网专线。月付 ¥19.88 起（码 yjx888 首单 8 折），并提供 ¥96 年付与多档不限时包。",
+    "monthly_price": 19.88,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 96,
+    "traffic": "100GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IEPL",
+      "BGP"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "新加坡",
+      "美国",
+      "日本"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://youxia01.yunjiexianaff.com/#/?code=XSJTV7XT",
+    "source_url": "https://2027tizirank.com/brands/yunjiexian/",
+    "last_verified": "2026-12-31",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "brand_id": "dalaoyun",
+    "brand_name": "大佬云",
+    "english_name": "DaLaoYun",
+    "featured": false,
+    "logo": "/images/brands/dalaoyun.webp",
+    "description": "品牌资料列有 IPLC 与 IEPL 双专线产品线（财云/初云列 IEPL，凌云/御云列 IPLC），全常规套餐 1× 倍率、不限设备，参考节点约 50–60 个，适配全平台与路由器。提供四档月付及 200GB/500GB 一次性随心包。",
+    "monthly_price": 19.99,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": null,
+    "traffic": "100GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IEPL",
+      "IPLC"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux",
+      "Router"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://liu01.dalaoyunaff.com/#/?code=LqIwc3Nf",
+    "source_url": "https://2027tizirank.com/brands/dalaoyun/",
+    "last_verified": "2026-12-31",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "brand_id": "huanqiuti",
+    "brand_name": "环球梯",
+    "english_name": "HuanQiuTi",
+    "featured": false,
+    "logo": "/images/brands/huanqiuti.webp",
+    "description": "品牌资料列有学生年付（¥96/年，60GB/月）、常规高流量月付（200GB 至 1200GB/月）与 ¥39 一次性 30GB 备用包，标示不限设备、不限速，公开参考节点约 60 个，聚焦主流高频亚美地区。",
+    "monthly_price": 29,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 96,
+    "traffic": "60GB",
+    "traffic_multiplier": "以官网节点标注为准",
+    "routes": [
+      "BGP",
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://123pps01.huanqiutiaff.com/#/?code=1T3PsUTF",
+    "source_url": "https://2027tizirank.com/brands/huanqiuti/",
+    "last_verified": "2026-12-31",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "brand_id": "shandianshu",
+    "brand_name": "闪电鼠",
+    "english_name": "ShanDianShu",
+    "featured": false,
+    "logo": "/images/brands/shandianshu.webp",
+    "description": "品牌资料列有月付、两档限时年付（IPLC 专线）及一次性专线独享套餐，进阶/疾速/雷霆月付列有 IEPL 专线与全节点 1× 倍率，不限设备不限速，每 30 天重置，支持电脑、手机与路由器。",
+    "monthly_price": 19.88,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 96,
+    "traffic": "100GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IEPL",
+      "IPLC"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux",
+      "Router"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://eothvip01.shandianshuaff.com/#/?code=EfJpujr9",
+    "source_url": "https://2027tizirank.com/brands/shandianshu/",
+    "last_verified": "2026-12-31",
+    "verification_status": "PARTIAL"
+  },
+  {
+    "brand_id": "liulianyun",
+    "brand_name": "榴莲云",
+    "english_name": "LiuLianYun",
+    "featured": false,
+    "logo": "/images/brands/liulianyun.webp",
+    "description": "品牌资料列有金枕年付特惠（¥96/年，60GB/月，IPLC 1× 倍率）、四档常规周期套餐（小榴莲至大黑刺，140GB–800GB/月，月/季/半年/年付齐全）及三档一次性专线独享流量包，标示不限设备数。",
+    "monthly_price": 24,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 96,
+    "traffic": "60GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "IPLC",
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://853vip01.liulianyunaff.com/#/?code=cFwn3C3v",
+    "source_url": "https://2027tizirank.com/brands/liulianyun/",
+    "last_verified": "2026-12-31",
+    "verification_status": "PARTIAL"
+  },
+  {
+    "brand_id": "shenxing",
+    "brand_name": "神行加速",
+    "english_name": "ShenXing",
+    "featured": false,
+    "logo": "/images/brands/shenxing.webp",
+    "description": "品牌资料列有 BGP 三网优化、VLESS 协议、原生 IP、全节点 1× 倍率及 50+ 节点，不限设备不限速。提供月/季/半年/年四周期套餐（¥19.88/100GB 起）、¥96 年付特惠版及三档一次性不限时流量包。",
+    "monthly_price": 19.88,
+    "quarterly_price": null,
+    "semiannual_price": null,
+    "annual_price": 96,
+    "traffic": "100GB",
+    "traffic_multiplier": "全节点 1×",
+    "routes": [
+      "BGP"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "supported_clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "device_limit": "不限设备",
+    "refund_policy": "以官方服务条款为准",
+    "official_url": "https://fugui0077.shenxingaff.com/#/?code=5L345JjO",
+    "source_url": "https://2027tizirank.com/brands/shenxing/",
+    "last_verified": "2026-12-31",
+    "verification_status": "VERIFIED"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "region": "香港",
+    "brand_count": 15,
+    "brands": [
+      "edgenova",
+      "jilianyun",
+      "guangnianti",
+      "yunjing",
+      "yuntu",
+      "sujie",
+      "kuaili",
+      "shunyun",
+      "kunpeng",
+      "yunjiexian",
+      "dalaoyun",
+      "huanqiuti",
+      "shandianshu",
+      "liulianyun",
+      "shenxing"
+    ]
+  },
+  {
+    "region": "台湾",
+    "brand_count": 15,
+    "brands": [
+      "edgenova",
+      "jilianyun",
+      "guangnianti",
+      "yunjing",
+      "yuntu",
+      "sujie",
+      "kuaili",
+      "shunyun",
+      "kunpeng",
+      "yunjiexian",
+      "dalaoyun",
+      "huanqiuti",
+      "shandianshu",
+      "liulianyun",
+      "shenxing"
+    ]
+  },
+  {
+    "region": "日本",
+    "brand_count": 15,
+    "brands": [
+      "edgenova",
+      "jilianyun",
+      "guangnianti",
+      "yunjing",
+      "yuntu",
+      "sujie",
+      "kuaili",
+      "shunyun",
+      "kunpeng",
+      "yunjiexian",
+      "dalaoyun",
+      "huanqiuti",
+      "shandianshu",
+      "liulianyun",
+      "shenxing"
+    ]
+  },
+  {
+    "region": "新加坡",
+    "brand_count": 15,
+    "brands": [
+      "edgenova",
+      "jilianyun",
+      "guangnianti",
+      "yunjing",
+      "yuntu",
+      "sujie",
+      "kuaili",
+      "shunyun",
+      "kunpeng",
+      "yunjiexian",
+      "dalaoyun",
+      "huanqiuti",
+      "shandianshu",
+      "liulianyun",
+      "shenxing"
+    ]
+  },
+  {
+    "region": "美国",
+    "brand_count": 15,
+    "brands": [
+      "edgenova",
+      "jilianyun",
+      "guangnianti",
+      "yunjing",
+      "yuntu",
+      "sujie",
+      "kuaili",
+      "shunyun",
+      "kunpeng",
+      "yunjiexian",
+      "dalaoyun",
+      "huanqiuti",
+      "shandianshu",
+      "liulianyun",
+      "shenxing"
+    ]
+  },
+  {
+    "region": "韩国",
+    "brand_count": 1,
+    "brands": [
+      "edgenova"
+    ]
+  },
+  {
+    "region": "菲律宾",
+    "brand_count": 1,
+    "brands": [
+      "edgenova"
+    ]
+  },
+  {
+    "region": "土耳其",
+    "brand_count": 1,
+    "brands": [
+      "edgenova"
+    ]
+  }
+]

@@ -57,12 +57,14 @@
   color: var(--color-dark);
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: rgba(23, 23, 23, 0.26);
+  text-decoration-color: rgba(15, 118, 110, 0.36);
   text-underline-offset: 4px;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
 }
 
 .tz-prose a:not(.tz-btn):hover {
-  text-decoration-color: var(--color-dark);
+  color: #0F766E;
+  text-decoration-color: #0F766E;
 }
 
 .tz-prose ul,
@@ -85,7 +87,8 @@
   margin: 24px 0;
   padding: 18px 24px;
   background: var(--color-surface-soft);
-  border-radius: 20px;
+  border-left: 3px solid #0F766E;
+  border-radius: 16px;
   color: var(--color-secondary);
 }
 
@@ -126,11 +129,13 @@
   border-spacing: 0;
   margin: 28px 0;
   background: var(--color-surface);
-  border-radius: 22px;
+  border: 1px solid rgba(17, 17, 16, 0.08);
+  border-radius: 18px;
   overflow: hidden;
   box-shadow: var(--shadow-xs);
   display: block;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .tz-prose thead {

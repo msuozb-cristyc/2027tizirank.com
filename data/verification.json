@@ -1,0 +1,16 @@
+{
+  "generated_at": "2027-01-02T06:54:11.972Z",
+  "archive_version": "2026-12-31",
+  "total_brands": 15,
+  "total_packages": 41,
+  "status_breakdown": {
+    "VERIFIED": 8,
+    "PARTIAL": 7,
+    "UNVERIFIED": 0
+  },
+  "rules": {
+    "VERIFIED": "有明确官方公开资料或后台截图核验支持，核心价格与规格完整",
+    "PARTIAL": "核心注册入口与主要套餐已核验，部分字段（如精确节点总数）官方未公开",
+    "UNVERIFIED": "暂无足够公开证据支持"
+  }
+}
